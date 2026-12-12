@@ -4,14 +4,13 @@
 
 un canal sobre programar — desde cero — completamente en la terminal.
 
-sin IDE. sin clics. solo **vim**, **bash**, **git** y una pantalla en negro.
+sin clics. solo **vim**, **bash**, **git** y una pantalla en negro.
 
 todo el código vive aquí. clónalo, rómpelo, hazlo tuyo.
 
 ### dónde verlo
 
-- youtube → [@iriidian77](https://youtube.com/@iriidian77)
-- tiktok → [@iriidian77](https://tiktok.com/@iriidian77)
+- youtube → [iriidian77](https://www.youtube.com/channel/UCYBHMyEj-pRWdeW_bVreVBQ)
 
 ### por dónde empezar
 
